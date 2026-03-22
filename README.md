@@ -4,7 +4,7 @@
 
 🌱 i work with datasets large and small, to translate them into meaningful insights
 
-🌎 i'm here to build a sustainable portfolio and showcase some interesting projects or revelations made throughout this journey
+🌎 i'm here to build a sustainable portfolio and share some interesting projects or revelations made along the way
 
 👾 Python, R, SQL, Tableau, Power BI
 
