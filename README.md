@@ -1,4 +1,14 @@
-## Hi there 👋
+## hello!
+
+🙋🏻‍♀️ i'm Nadiya, a fresh-grad and aspiring data analyst
+
+🌱 i work with datasets large and small, to translate them into meaningful insights
+
+🌎 i'm here to build a sustainable portfolio and showcase some interesting projects or revelations made throughout this journey
+
+👾 Python, R, SQL, Tableau, Power BI
+
+💬 let's connect and discuss how i can expand my skills and contribute to your team!
 
 <!--
 **n-jayasaputra/n-jayasaputra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
