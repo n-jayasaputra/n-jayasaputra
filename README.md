@@ -4,9 +4,9 @@
 
 🌱 i work with datasets large and small, to translate them into meaningful insights
 
-🌎 i'm here to build a sustainable portfolio and share some interesting projects or revelations made along the way
+🌎 recently started this page to build a sustainable portfolio and share some interesting projects along this journey
 
-👾 Python, R, SQL, Tableau, Power BI
+👾 Python, R, SQL, Tableau, Power BI, Power Query, DAX
 
 💬 let's connect and discuss how i can expand my skills and contribute to your team!
 
